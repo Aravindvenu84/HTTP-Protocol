@@ -1,4 +1,4 @@
-````markdown
+
 # 🌐 Understanding HTTP Protocol in Detail
 
 HTTP (**HyperText Transfer Protocol**) is the communication protocol used between a **client** (browser, mobile app, API tool) and a **server** on the web.
@@ -463,7 +463,7 @@ Understanding HTTP is essential for:
 
 ```
 ```
-````markdown
+
 # 🌐 HTTP Security Headers, CORS & Authentication
 
 This guide explains important HTTP security headers, Cross-Origin Resource Sharing (CORS), and common HTTP authentication methods used in modern web applications.
